@@ -1,16 +1,16 @@
 <div align="center">
 
-  <!-- DYNAMIC WAVING HEADER BANNER (Valid XML & High-Res) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=200&section=header&text=Debjeet%20Dhar&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI%20Builder&descAlignY=62&descAlign=50" width="100%" alt="Debjeet Dhar Banner" />
+  <!-- MODERN WAVING HEADER BANNER -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=200&section=header&text=Debjeet%20Dhar&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Frontend%20Web%20Developer%20%E2%80%A2%20JavaScript%20(ES6%2B)%20%E2%80%A2%20Clean%20UI%20Builder&descAlignY=62&descAlign=50" width="100%" alt="Debjeet Dhar Banner" />
 
-  <!-- DYNAMIC TYPING SVG -->
+  <!-- TYPING ANIMATION (100% REAL SKILLS & BIO) -->
   <a href="https://github.com/DebjeetDev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Software+Engineer+%C2%B7+Full+Stack+Developer;Architecting+Scalable+Web+Apps+%26+Cloud+Systems;Modern+JavaScript+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Next.js;Building+Autonomous+AI+Assistants+%26+Intelligent+Agents;Engineering+with+Precision+%C2%B7+Clean+Code+Standards" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Frontend+Web+Developer+%C2%B7+Kolkata%2C+India;Modern+JavaScript+(ES6%2B)+%C2%B7+HTML5+%C2%B7+CSS3+%C2%B7+DOM+APIs;Closures+%C2%B7+Immutable+Pipelines+%C2%B7+Defensive+JS+Code;Learning.+Building.+Improving.+Every+Day." alt="Typing Animation" />
   </a>
 
   <br />
 
-  <!-- BADGES & SOCIAL LINKS -->
+  <!-- VERIFIED LINKS & PROFILE COUNTER -->
   <p align="center">
     <a href="https://github.com/DebjeetDev"><img src="https://img.shields.io/badge/GitHub-DebjeetDev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/debjeet-dhar/"><img src="https://img.shields.io/badge/LinkedIn-Debjeet%20Dhar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -22,103 +22,140 @@
 
 ---
 
-### 👨‍💻 Engineering Identity
+## 👨‍💻 About Me
 
 ```javascript
 const debjeet = {
   pronouns: "he/him",
-  role: "Software Engineer & Full Stack Developer",
-  location: "Kolkata, India",
-  coreStack: ["JavaScript (ES6+)", "TypeScript", "React", "Next.js", "Node.js"],
-  engineeringStandards: {
-    cleanCode: "SonarLint & ESLint Verified",
-    versionControl: "Semantic Git & GitHub Actions CI/CD",
-    mindset: "No shallow tutorials. Only deep, battle-tested engineering."
-  },
-  currentMilestone: "Mastering V8 Runtime Internals, Concurrency & Microservices"
+  role: "Frontend Web Developer",
+  location: "Kolkata, India 🇮🇳",
+  coreStack: ["HTML5", "CSS3", "JavaScript (ES6+)", "DOM APIs", "LocalStorage"],
+  engineeringFocus: [
+    "Closures & Private State Encapsulation",
+    "Immutable Array Pipelines (reduce, filter, map, toSorted)",
+    "Defensive Input Validation & Edge-Case Testing",
+    "Responsive UI & Event Delegation"
+  ],
+  currentlyAdvancing: ["Async JavaScript & REST APIs", "React Fundamentals"],
+  dailyMindset: "Learning. Building. Improving. Every Day."
 };
 ```
 
-> *"Good software isn't only about writing code — it's about solving real-world problems with robust, scalable architecture."*
+> *"I believe strong frontend engineering starts with rock-solid fundamentals — writing clean, defensive JavaScript that handles real-world edge cases."*
 
 ---
 
-## 🛠️ Technical Stack & Arsenal
+## 🛠️ Tech Stack & Daily Tools
 
-### 🌐 Frontend Engineering
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="Frontend Technologies" />
-</p>
+<div align="center">
 
-### ⚙️ Backend & Architecture
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" alt="Backend Technologies" />
-</p>
+  **Core Web & Runtime**
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,js,nodejs" alt="HTML5, CSS3, JavaScript, Node.js" />
+  </p>
 
-### 🔐 Authentication & Security
-<p align="center">
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens" alt="JWT" />
-  <img src="https://img.shields.io/badge/Bcrypt-grey?style=for-the-badge" alt="Bcrypt" />
-  <img src="https://img.shields.io/badge/PassportJS-34E27A?style=for-the-badge&logo=passport" alt="PassportJS" />
-</p>
+  **Workflow & Deployment**
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux" alt="Git, GitHub, VS Code, Vercel, Linux" />
+  </p>
 
-### 🧰 DevOps & Tooling
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker" alt="Developer Tools" />
-</p>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<!-- 
-  [PROJECT REPOSITORIES PLACEHOLDER]
-  Add your live repositories here as each project is completed and deployed.
-  Format:
-  ### 🤖 Project Name
-  Brief engineering description and architecture summary.
-  🔗 Link to repository
--->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/DebjeetDev/MemoBrain">MemoBrain</a></h3>
+      <p><b>Interactive Flashcard & Quiz Study Web App</b></p>
+      <p>
+        <a href="https://memobrain-study-help.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/DebjeetDev/MemoBrain"><img src="https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Stack" /></a>
+      </p>
+      <ul>
+        <li>3D flip flashcards with category tagging & instant creation modal</li>
+        <li>Event delegation (<code>e.target.closest</code>) for clean DOM handling</li>
+        <li>Persistent browser storage via <code>localStorage</code> & <code>crypto.randomUUID()</code></li>
+        <li>Mobile-responsive sidebar navigation & custom toast notifications</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📺 <a href="https://github.com/DebjeetDev/stream-os-engine">STREAM-OS Engine</a></h3>
+      <p><b>Secure In-Memory Subscription Plan Wallet</b></p>
+      <p>
+        <a href="https://github.com/DebjeetDev/stream-os-engine"><img src="https://img.shields.io/badge/Tests-35%2F35_Passing-22c55e?style=flat-square" alt="35/35 Tests Passing" /></a>
+        <img src="https://img.shields.io/badge/Dependencies-0-0284c7?style=flat-square" alt="Zero Dependencies" />
+      </p>
+      <ul>
+        <li>Locks secret PIN, failed-attempt counter & plan list inside a private JS closure</li>
+        <li>Brute-force protection: permanently locks (`403`) after 3 wrong PIN attempts</li>
+        <li>Non-mutating plan operations with predictable <code>{ status, ok, data }</code> envelopes</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/DebjeetDev/flipkart-multi-filter">Flipkart Multi-Filter</a></h3>
+      <p><b>Defensive E-Commerce Product Filtering Pipeline</b></p>
+      <p>
+        <a href="https://github.com/DebjeetDev/flipkart-multi-filter"><img src="https://img.shields.io/badge/Tests-8%2F8_Passing-22c55e?style=flat-square" alt="8/8 Tests Passing" /></a>
+        <img src="https://img.shields.io/badge/Pure-Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JS" />
+      </p>
+      <ul>
+        <li>Filters noisy product catalogs by category, budget (≤ ₹50,000), rating & stock</li>
+        <li>Safely skips malformed rows using guard clauses & <code>Number.isFinite()</code></li>
+        <li>Uses <code>reduce</code>, <code>filter</code> & immutable <code>toSorted()</code> without touching source arrays</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 <a href="https://github.com/DebjeetDev/upi-leak-detector">UPI Leak Detector</a></h3>
+      <p><b>Messy Bank/UPI Data Cleaner & Spend Analyzer</b></p>
+      <p>
+        <a href="https://github.com/DebjeetDev/upi-leak-detector"><img src="https://img.shields.io/badge/Engine-Zero_Dependencies-0284c7?style=flat-square" alt="Zero Dependencies" /></a>
+        <img src="https://img.shields.io/badge/Pure-Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JS" />
+      </p>
+      <ul>
+        <li>Sanitizes dirty transaction arrays (numeric strings, corrupt rows, null values)</li>
+        <li>Uses <code>reduce</code> + <code>Set</code> to flag recurring subscription/spend leaks (3+ repeats)</li>
+        <li>Computes clean spend totals and transaction summaries</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Activity & Breakdown
+
+<p align="center">
+  <a href="https://github.com/DebjeetDev">
+    <img height="175" src="https://streak-stats.demolab.com?user=DebjeetDev&theme=tokyonight&hide_border=true" alt="Debjeet's GitHub Streak" />
+  </a>
+  <a href="https://github.com/DebjeetDev">
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DebjeetDev&theme=tokyonight" alt="Top Repo Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DebjeetDev">
+    <img width="680" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DebjeetDev&theme=tokyonight" alt="GitHub Contribution Overview" />
+  </a>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/debjeet-dhar/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:debjeetdhar.dev@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  &nbsp;
+  <a href="https://memobrain-study-help.vercel.app"><img src="https://img.shields.io/badge/Try_MemoBrain_Live-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="MemoBrain Live" /></a>
+</p>
 
 <div align="center">
-  <p><i>⚡ Production projects currently in active engineering. Repositories will be linked here upon live deployment.</i></p>
-</div>
-
----
-
-## 📊 GitHub Analytics & Engineering Velocity
-
-<p align="center">
-  <a href="https://github.com/DebjeetDev">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=DebjeetDev&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Debjeet's GitHub Stats" />
-  </a>
-  <a href="https://github.com/DebjeetDev">
-    <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=DebjeetDev&theme=tokyonight&hide_border=true" alt="Debjeet's Streak Stats" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DebjeetDev">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DebjeetDev&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
-  </a>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/debjeet-dhar/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="https://twitter.com/DebjeetDhar"><img src="https://skillicons.dev/icons?i=twitter" alt="Twitter / X" /></a>
-  &nbsp;&nbsp;
-  <a href="https://instagram.com/DebjeetDhar"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/DebjeetDev"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-</p>
-
----
-
-<div align="center">
-  <sub><b>⭐️ Building scalable software with relentless dedication · Kolkata, India 🇮🇳</b></sub>
+  <sub><b>Consistent daily builder · Kolkata, India 🇮🇳</b></sub>
 </div>
