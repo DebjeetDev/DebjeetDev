@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,45:075985,100:38bdf8&height=220&section=header&text=DEBJEET%20DHAR&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=BUILDING%20THE%20FOUNDATIONS%20FOR%20INTELLIGENT%20PRODUCTS&descSize=14&descAlignY=58" width="100%" alt="Debjeet Dhar — building the foundations for intelligent products" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,45:075985,100:38bdf8&height=220&section=header&text=DEBJEET%20DHAR&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=LEARNING%20DEEPER%20%E2%80%A2%20BUILDING%20WITH%20PURPOSE&descSize=15&descAlignY=58" width="100%" alt="Debjeet Dhar — Learning deeper, building with purpose" />
 
 <a href="https://github.com/DebjeetDev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Python+%C2%B7+Software+Engineering+%C2%B7+Applied+AI;Learning+deeply.+Building+with+purpose.;One+project%2C+one+improvement+at+a+time." alt="Python, software engineering and applied AI — learning and building with purpose" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Python+%C2%B7+JavaScript+%C2%B7+Software+Engineering;Learning+to+build+reliable+AI-powered+products;Learn.+Build.+Debug.+Improve." alt="Python, JavaScript and software engineering — learning to build AI-powered products" />
 </a>
 
 <p>
-  <a href="https://github.com/DebjeetDev"><img src="https://img.shields.io/badge/GitHub-DebjeetDev-0b1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://www.linkedin.com/in/debjeet-dhar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-075985?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-  <a href="mailto:debjeetdhar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0284c7?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+  <a href="https://github.com/DebjeetDev"><img src="https://img.shields.io/badge/GitHub-DebjeetDev-0b1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/debjeet-dhar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-075985?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:debjeetdhar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0284c7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 **Learning. Building. Improving. Every Day.**
@@ -22,29 +22,31 @@
 
 ```javascript
 const debjeet = {
-  basedIn: "Kolkata, India 🇮🇳",
-  journey: "Growing toward AI-focused software engineering",
+  location: "Kolkata, India 🇮🇳",
   buildingWith: ["Python", "Pydantic", "JavaScript"],
-  exploring: ["Testing", "Data", "Machine Learning", "Applied AI"],
-  philosophy: "Learn deeply. Build carefully. Keep improving."
+  currentlyLearning: ["Testing", "Data", "Software Engineering"],
+  workingToward: "Building useful and reliable AI-powered products",
+  mindset: "Learn → Build → Debug → Improve"
 };
 ```
 
-I started by building web projects and exploring how software solves everyday problems. Now I'm strengthening my Python and engineering foundations, with a long-term goal of creating useful, reliable AI-powered products.
+I started by exploring web development and building interactive projects. Now I'm strengthening my Python foundations, learning to test and debug my work, and taking the next steps toward applied AI.
 
-> I don't just want to make software work. I want to understand it, improve it, and build things people can use.
+> I want to understand how things work—not just make them work.
 
 ---
 
 ## 🔭 On my workbench
 
-**[AI Data Validator](https://github.com/DebjeetDev/ai-data-validator)** · `Python` `Pydantic` `JSON` · **Work in progress**
+### 🧪 [AI Data Validator](https://github.com/DebjeetDev/ai-data-validator) · Work in progress
 
-A small data-validation project that reads structured records, checks them against a schema, and separates valid records from errors. I'm using it to learn how to make data-handling code clearer and more dependable.
+A Python project for validating structured records with Pydantic. It reads JSON input, checks records against a schema, and separates valid records from validation errors.
 
-`CURRENT FOCUS` &nbsp; Testing the important cases · improving the CLI · documenting the project
+`Python` &nbsp; `Pydantic` &nbsp; `JSON` &nbsp; `pytest`
 
-[**Explore the code →**](https://github.com/DebjeetDev/ai-data-validator)
+**Current focus:** writing tests, improving the CLI, and documenting the project.
+
+[Explore the repository →](https://github.com/DebjeetDev/ai-data-validator)
 
 ---
 
@@ -53,14 +55,13 @@ A small data-validation project that reads structured records, checks them again
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 MemoBrain</h3>
+      <h3>🧠 <a href="https://github.com/DebjeetDev/MemoBrain">MemoBrain</a></h3>
       <p>A flashcard and quiz app for a more interactive study experience.</p>
       <p><code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
-      <a href="https://github.com/DebjeetDev/MemoBrain">Repository ↗</a> &nbsp;·&nbsp;
-      <a href="https://memobrain-study-help.vercel.app/">Live demo ↗</a>
+      <a href="https://github.com/DebjeetDev/MemoBrain">Repository ↗</a> &nbsp;·&nbsp; <a href="https://memobrain-study-help.vercel.app/">Live demo ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>📺 STREAM-OS Engine</h3>
+      <h3>📺 <a href="https://github.com/DebjeetDev/stream-os-engine">STREAM-OS Engine</a></h3>
       <p>An in-memory subscription-plan engine exploring private state and predictable operations.</p>
       <p><code>JavaScript</code> · <code>Closures</code> · <code>Validation</code></p>
       <a href="https://github.com/DebjeetDev/stream-os-engine">Repository ↗</a>
@@ -68,14 +69,14 @@ A small data-validation project that reads structured records, checks them again
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 Flipkart Multi-Filter</h3>
-      <p>A filtering pipeline for a product catalog, with input checks and selection rules.</p>
+      <h3>🛒 <a href="https://github.com/DebjeetDev/flipkart-multi-filter">Flipkart Multi-Filter</a></h3>
+      <p>A product-filtering pipeline with input checks and selection rules.</p>
       <p><code>JavaScript</code> · <code>Filtering</code> · <code>Data</code></p>
       <a href="https://github.com/DebjeetDev/flipkart-multi-filter">Repository ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 UPI Leak Detector</h3>
-      <p>A JavaScript project exploring transaction cleaning and recurring-spend detection.</p>
+      <h3>💰 <a href="https://github.com/DebjeetDev/upi-leak-detector">UPI Leak Detector</a></h3>
+      <p>A JavaScript project for cleaning transaction data and exploring spend summaries.</p>
       <p><code>JavaScript</code> · <code>Data Cleaning</code> · <code>Logic</code></p>
       <a href="https://github.com/DebjeetDev/upi-leak-detector">Repository ↗</a>
     </td>
@@ -86,12 +87,43 @@ A small data-validation project that reads structured records, checks them again
 
 ## 🛠️ Tools in my journey
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,neovim&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub, Linux and Neovim" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,neovim&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, GitHub, Linux and Neovim" />
+
+</div>
 
 **Working with:** Python · Pydantic · JavaScript · HTML/CSS · Git · uv  
-**Learning next:** pytest · SQL · data analysis · machine learning · applied AI
+**Exploring:** pytest · data · machine learning · applied AI
+
+---
+
+## 📊 GitHub activity & breakdown
+
+<div align="center">
+
+<a href="https://github.com/DebjeetDev">
+  <img height="175" src="https://streak-stats.demolab.com/?user=DebjeetDev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak statistics" />
+</a>
+<a href="https://github.com/DebjeetDev">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DebjeetDev&theme=tokyonight" alt="Public repositories by language" />
+</a>
+
+<br />
+
+<a href="https://github.com/DebjeetDev">
+  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DebjeetDev&theme=tokyonight" alt="GitHub contribution overview" />
+</a>
+
+<br />
+
+<a href="https://github.com/DebjeetDev">
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DebjeetDev&bg_color=0d1117&color=bad6ec&line=38bdf8&point=7dd3fc&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Recent GitHub contribution activity graph" />
+</a>
+
+<sub>Small steps, consistent progress. ✨</sub>
+
+</div>
 
 ---
 
@@ -105,7 +137,7 @@ Data, statistics & machine learning
 Reliable AI applications & useful products
 ```
 
-My goal is to grow into an AI-focused software engineer who can **build, test, explain and improve** the things I create. I believe big ideas become real through small, consistent steps.
+I'm working toward becoming an AI-focused software engineer who can **build, test, explain and improve** the things I create.
 
 ---
 
